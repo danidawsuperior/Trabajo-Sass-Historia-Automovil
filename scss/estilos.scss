@@ -39,12 +39,11 @@ header {
 
     nav {
         margin-top: v.$espacio-medio;
-
         display: flex;
         justify-content: center;
         gap: v.$espacio-grande;
         flex-wrap: wrap;
-        
+
 
         a {
             color: v.$color-blanco;
@@ -62,7 +61,7 @@ header {
 section {
     @include m.tarjeta;
     margin-bottom: v.$espacio-grande;
-    border-top: 4px solid v.$color-secundario;
+    border-top: 4px;
 
     h2 {
         font-size: v.$subtitulo;
@@ -83,9 +82,38 @@ section {
     img {
         width: 100%;
         max-height: 400px;
-        object-fit: cover;
+        object-fit: contain;
         border-radius: 8px;
         margin-bottom: v.$espacio-medio;
+    }
+}
+
+//Página de inicio
+.pagina-inicio {
+    section {
+        @include m.tarjeta;
+        margin-bottom: v.$espacio-grande;
+
+        h3 {
+            margin-bottom: v.$espacio-medio;
+        }
+
+        .contenido-inicio {
+            display: flex;
+            align-items: center;
+            gap: v.$espacio-medio;
+
+            img {
+                width: 50%;
+                height: 400px;
+                object-fit: contain;
+            }
+
+            p {
+                width: 100%;
+                text-align: justify;
+            }
+        }
     }
 }
 
@@ -95,20 +123,52 @@ section {
         @include m.tarjeta;
         margin-bottom: v.$espacio-grande;
 
-        img {
-            max-width: 600px;
-            margin: auto auto v.$espacio-medio;
+        h3 {
+            margin-bottom: v.$espacio-medio;
+        }
+
+        .contenido-modelo {
+            display: flex;
+            align-items: center;
+            gap: v.$espacio-medio;
+
+            img {
+                width: 50%;
+                height: 400px;
+                object-fit: contain;
+            }
+
+            p {
+                width: 100%;
+                text-align: justify;
+            }
         }
     }
 }
 
+
 // Marcas
 .pagina-marcas {
-    section img {
-        max-width: 350px;
-        max-height: 250px;
-        object-fit: contain;
-        margin: auto auto v.$espacio-medio;
+    section {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+
+        h2 {
+            width: 100%;
+            text-align: center;
+        }
+
+        img {
+            width: 40%;
+            height: 180px;
+            object-fit: contain;
+        }
+
+        p {
+            width: 100%;
+            text-align: center;
+        }
     }
 }
 
@@ -139,22 +199,6 @@ section {
     h3: 1.3rem) {
     #{$titulo} {
         font-size: $tamano;
-    }
-}
-
-// Condición para aplicar estilos
-$modo-oscuro: false;
-
-@if $modo-oscuro {
-    body {
-        background-color: v.$color-principal;
-        color: v.$color-blanco;
-    }
-}
-
-@else {
-    body {
-        background-color: v.$color-fondo;
     }
 }
 
