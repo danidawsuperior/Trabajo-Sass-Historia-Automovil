@@ -1,0 +1,17 @@
+
+@use "variables" as v;
+
+// Centrar elementos
+@mixin centrar {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+// Estilo de las tarjetas
+@mixin tarjeta {
+    background-color: v.$color-blanco;
+    padding: v.$espacio-medio;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}

@@ -1,0 +1,18 @@
+{
+    "name": "historia-automovil",
+    "version": "1.0.0",
+    "description": "Proyecto de historia del automovil con Sass y Gulp",
+    "scripts": {
+        "gulp": "gulp"
+    },
+    "devDependencies": {
+        "gulp": "^5.0.1",
+        "gulp-sass": "^6.0.1",
+        "sass": "^2.1.0"
+    },
+    "main": "gulpfile.js",
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "type": "commonjs"
+}
